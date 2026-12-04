@@ -1,0 +1,326 @@
+{
+  "gru_f4_gate_r0_c0_s17": {
+    "encoder": "gru",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "transformer_f4_gate_r0_c0_s17": {
+    "encoder": "transformer",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f4_gate_r0_c0_s17": {
+    "encoder": "mamba",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "gru_f4_gate_r0_c0_s29": {
+    "encoder": "gru",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "transformer_f4_gate_r0_c0_s29": {
+    "encoder": "transformer",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f4_gate_r0_c0_s29": {
+    "encoder": "mamba",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "gru_f4_gate_r0_c0_s43": {
+    "encoder": "gru",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "transformer_f4_gate_r0_c0_s43": {
+    "encoder": "transformer",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f4_gate_r0_c0_s43": {
+    "encoder": "mamba",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "gru_f4_gate_r0_c0_s61": {
+    "encoder": "gru",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "transformer_f4_gate_r0_c0_s61": {
+    "encoder": "transformer",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f4_gate_r0_c0_s61": {
+    "encoder": "mamba",
+    "frames": 4,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f8_gate_r0_c0_s17": {
+    "encoder": "mamba",
+    "frames": 8,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f15_gate_r0_c0_s17": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f8_gate_r0_c0_s29": {
+    "encoder": "mamba",
+    "frames": 8,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f15_gate_r0_c0_s29": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f8_gate_r0_c0_s43": {
+    "encoder": "mamba",
+    "frames": 8,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f15_gate_r0_c0_s43": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f8_gate_r0_c0_s61": {
+    "encoder": "mamba",
+    "frames": 8,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f15_gate_r0_c0_s61": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "gate",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f15_shared_r0_c0_s17": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "shared",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f15_three_r0_c0_s17": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": false,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f15_shared_r0_c0_s29": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "shared",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f15_three_r0_c0_s29": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": false,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f15_shared_r0_c0_s43": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "shared",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f15_three_r0_c0_s43": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": false,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f15_shared_r0_c0_s61": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "shared",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f15_three_r0_c0_s61": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": false,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f15_three_r1_c0_s17": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": false,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f15_three_r1_c1_s17": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": true,
+    "seed": 17,
+    "host": "first"
+  },
+  "mamba_f15_three_r1_c0_s29": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": false,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f15_three_r1_c1_s29": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": true,
+    "seed": 29,
+    "host": "first"
+  },
+  "mamba_f15_three_r1_c0_s43": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": false,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f15_three_r1_c1_s43": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": true,
+    "seed": 43,
+    "host": "second"
+  },
+  "mamba_f15_three_r1_c0_s61": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": false,
+    "seed": 61,
+    "host": "second"
+  },
+  "mamba_f15_three_r1_c1_s61": {
+    "encoder": "mamba",
+    "frames": 15,
+    "query": "three",
+    "reason": true,
+    "consistency": true,
+    "seed": 61,
+    "host": "second"
+  }
+}

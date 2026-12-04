@@ -1,0 +1,6 @@
+numpy
+torch
+Pillow
+opencv-python
+shapely
+psutil

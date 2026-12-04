@@ -1,0 +1,13 @@
+{
+  "id": "example",
+  "stage": "A",
+  "seed": 17,
+  "ego": true,
+  "split_views": true,
+  "trajectory": true,
+  "trajectory_weight": 0.1,
+  "weighted": true,
+  "lora_lr": 5e-05,
+  "microbatch": 1,
+  "epochs": 1
+}

@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers>=4.57
+accelerate
+peft
+bitsandbytes
+numpy
+scipy
+scikit-learn
+Pillow
